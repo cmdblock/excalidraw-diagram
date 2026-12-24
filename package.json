@@ -1,0 +1,14 @@
+{
+  "name": "excalidraw-diagram-skill",
+  "version": "1.2.0",
+  "private": true,
+  "type": "module",
+  "description": "Helper scripts for the excalidraw-diagram Claude skill",
+  "scripts": {
+    "latex:render": "node scripts/latex-render.mjs",
+    "latex:build": "node scripts/build-latex-element.mjs"
+  },
+  "dependencies": {
+    "mathjax-full": "^3.2.2"
+  }
+}
